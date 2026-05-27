@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image2 Comic Tech PPT"
+  short_description: "Low-AI-feel comic-tech PPT workflow"
+  default_prompt: "Use $image2-comic-tech-ppt to turn my script into a low-AI-feel comic-tech PowerPoint with an image-2 demo first."
